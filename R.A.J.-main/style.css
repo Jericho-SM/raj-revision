@@ -1,0 +1,120 @@
+*{ 
+    margin: 0%; 
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: '' 
+}
+
+.navbar{background-color: #181a21;
+    display: flex;
+    position: fixed;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    box-shadow: 1px 4px 16px 1px rgba(0,0,0,0.75);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-style: bold;
+}
+
+.title{
+    font-size: 20px;
+}
+
+.nav-links{
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1rem;
+    transition: color 0.3s ease-in, box-shadow 0.35s ease;
+}
+
+.nav-links a:hover{
+    color: #f59b47;
+    text-shadow: 4px 1px 4px rgba(0,0,0,0.6);
+}
+
+.logo-brand{
+    width: 4rem;
+}
+
+.GIF{
+    width: 100%;
+}
+
+.villain{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('image/villain.gif');
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.villain-content h1{
+    font-size: 70px;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.villain-content p{
+    color: #ffffff;
+}
+
+.picks{
+    padding: 15px 40px;
+}
+
+
+
+.popular{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #173832;
+}
+
+.pooplar{
+    font-size: 1.5rem;
+    padding: 15px;
+    border-radius: 35px;
+}
+
+.hot-articles{
+    gap: 30px;
+    padding: 60px 30px;
+}
+
+.hot-img{
+    height: 300px;
+    border-radius: 10px;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.hot-img:hover{
+    transform: translateY(-7px);
+    border-radius: 10px;
+    box-shadow: -6px 11px 28px 2px rgba(0,0,0,0.75);
+}
+
+.popular h1{
+    margin-bottom: 20px;
+}
+
+.footer{
+    background-color: #181a21;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 5%;
+}
